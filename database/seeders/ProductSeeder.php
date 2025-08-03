@@ -1,0 +1,136 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class ProductSeeder extends Seeder {
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void {
+        DB::table('products')->insert([
+            [
+                'id'            => 1,
+                'user_id'       => 1,
+                'category'      => 'stationary',
+                'title'         => 'Artesia 24 Naturpur Premium',
+                'slug'          => 'artesia-24-naturpur-premium',
+                'feature_image' => 'frontend/images/private-use-2.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 05:51:29',
+                'updated_at'    => '2024-09-12 12:01:08',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 2,
+                'user_id'       => 1,
+                'category'      => 'stationary',
+                'title'         => 'Artesia 24 Naturpur Premium',
+                'slug'          => 'artesia-24-naturpur-premium-dRHRL',
+                'feature_image' => 'frontend/images/shopItem2.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 05:53:53',
+                'updated_at'    => '2024-09-12 12:04:23',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 3,
+                'user_id'       => 1,
+                'category'      => 'stationary',
+                'title'         => 'Artesia 24 Naturpur Premium',
+                'slug'          => 'artesia-24-naturpur-premium-i2xH7',
+                'feature_image' => 'frontend/images/private-use-5.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 05:55:55',
+                'updated_at'    => '2024-09-12 12:05:04',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 4,
+                'user_id'       => 1,
+                'category'      => 'stationary',
+                'title'         => 'Artesia 24 Naturpur Premium',
+                'slug'          => 'artesia-24-naturpur-premium-u4AtU',
+                'feature_image' => 'frontend/images/private-use-4.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 05:56:52',
+                'updated_at'    => '2024-09-12 12:05:29',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 5,
+                'user_id'       => 1,
+                'category'      => 'stationary',
+                'title'         => 'Artesia 24 Naturpur Premium',
+                'slug'          => 'artesia-24-naturpur-premium-OgypB',
+                'feature_image' => 'frontend/images/private-use-3.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 05:58:37',
+                'updated_at'    => '2024-09-12 12:05:47',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 6,
+                'user_id'       => 1,
+                'category'      => 'stationary',
+                'title'         => 'Artesia 24 Naturpur Premium',
+                'slug'          => 'artesia-24-naturpur-premium-ZkM1l',
+                'feature_image' => 'frontend/images/private-use-6.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 05:59:40',
+                'updated_at'    => '2024-09-12 12:06:08',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 7,
+                'user_id'       => 1,
+                'category'      => 'management',
+                'title'         => 'AquaSpin',
+                'slug'          => 'aquaspin',
+                'feature_image' => 'frontend/images/property-1.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 06:09:48',
+                'updated_at'    => '2024-09-12 12:13:48',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 8,
+                'user_id'       => 1,
+                'category'      => 'management',
+                'title'         => 'Hydroxil',
+                'slug'          => 'hydroxil',
+                'feature_image' => 'frontend/images/property-2.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 06:10:47',
+                'updated_at'    => '2024-09-12 12:14:04',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 9,
+                'user_id'       => 1,
+                'category'      => 'management',
+                'title'         => 'Stratos Water Softening System',
+                'slug'          => 'stratos-water-softening-system',
+                'feature_image' => 'frontend/images/property-3.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 06:11:55',
+                'updated_at'    => '2024-09-12 12:14:18',
+                'deleted_at'    => null,
+            ],
+            [
+                'id'            => 10,
+                'user_id'       => 1,
+                'category'      => 'service',
+                'title'         => 'Artesia 24 Naturpur Premium',
+                'slug'          => 'artesia-24-naturpur-premium-vm6ix',
+                'feature_image' => 'frontend/images/blue-water-splashed1.png',
+                'status'        => 'active',
+                'created_at'    => '2024-09-12 06:13:05',
+                'updated_at'    => '2024-09-12 12:14:48',
+                'deleted_at'    => null,
+            ],
+        ]);
+    }
+}

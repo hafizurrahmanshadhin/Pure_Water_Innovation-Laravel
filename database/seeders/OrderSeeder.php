@@ -1,0 +1,118 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class OrderSeeder extends Seeder {
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void {
+        DB::table('orders')->insert([
+            [
+                'id'                  => 1,
+                'transaction_id'      => 1,
+                'user_id'             => 2,
+                'product_id'          => 2,
+                'product_price'       => 255.00,
+                'quantity'            => 2,
+                'discount_percentage' => 15.00,
+                'payed_amount'        => 510.00,
+                'currency'            => 'usd',
+                'payment_status'      => 'paid',
+                'notes'               => 'SEPA',
+                'status'              => 'active',
+                'created_at'          => '2024-09-19 23:37:51',
+                'updated_at'          => '2024-09-19 23:37:51',
+                'deleted_at'          => null,
+            ],
+            [
+                'id'                  => 2,
+                'transaction_id'      => 1,
+                'user_id'             => 2,
+                'product_id'          => 1,
+                'product_price'       => 255.00,
+                'quantity'            => 3,
+                'discount_percentage' => 15.00,
+                'payed_amount'        => 765.00,
+                'currency'            => 'usd',
+                'payment_status'      => 'paid',
+                'notes'               => 'SEPA',
+                'status'              => 'active',
+                'created_at'          => '2024-09-19 23:37:51',
+                'updated_at'          => '2024-09-19 23:37:51',
+                'deleted_at'          => null,
+            ],
+            [
+                'id'                  => 3,
+                'transaction_id'      => 1,
+                'user_id'             => 2,
+                'product_id'          => 3,
+                'product_price'       => 255.00,
+                'quantity'            => 4,
+                'discount_percentage' => 15.00,
+                'payed_amount'        => 1020.00,
+                'currency'            => 'usd',
+                'payment_status'      => 'paid',
+                'notes'               => 'SEPA',
+                'status'              => 'active',
+                'created_at'          => '2024-09-19 23:37:51',
+                'updated_at'          => '2024-09-19 23:37:51',
+                'deleted_at'          => null,
+            ],
+            [
+                'id'                  => 4,
+                'transaction_id'      => 1,
+                'user_id'             => 2,
+                'product_id'          => 4,
+                'product_price'       => 255.00,
+                'quantity'            => 5,
+                'discount_percentage' => 15.00,
+                'payed_amount'        => 1275.00,
+                'currency'            => 'usd',
+                'payment_status'      => 'paid',
+                'notes'               => 'SEPA',
+                'status'              => 'active',
+                'created_at'          => '2024-09-19 23:37:51',
+                'updated_at'          => '2024-09-19 23:37:51',
+                'deleted_at'          => null,
+            ],
+            [
+                'id'                  => 5,
+                'transaction_id'      => 1,
+                'user_id'             => 2,
+                'product_id'          => 5,
+                'product_price'       => 255.00,
+                'quantity'            => 6,
+                'discount_percentage' => 15.00,
+                'payed_amount'        => 1530.00,
+                'currency'            => 'usd',
+                'payment_status'      => 'paid',
+                'notes'               => 'SEPA',
+                'status'              => 'active',
+                'created_at'          => '2024-09-19 23:37:51',
+                'updated_at'          => '2024-09-19 23:37:51',
+                'deleted_at'          => null,
+            ],
+            [
+                'id'                  => 6,
+                'transaction_id'      => 1,
+                'user_id'             => 2,
+                'product_id'          => 6,
+                'product_price'       => 255.00,
+                'quantity'            => 7,
+                'discount_percentage' => 15.00,
+                'payed_amount'        => 1785.00,
+                'currency'            => 'usd',
+                'payment_status'      => 'paid',
+                'notes'               => 'SEPA',
+                'status'              => 'active',
+                'created_at'          => '2024-09-19 23:37:51',
+                'updated_at'          => '2024-09-19 23:37:51',
+                'deleted_at'          => null,
+            ],
+        ]);
+    }
+}

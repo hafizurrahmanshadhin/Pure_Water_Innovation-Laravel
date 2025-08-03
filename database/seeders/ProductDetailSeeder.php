@@ -1,0 +1,136 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class ProductDetailSeeder extends Seeder {
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void {
+        DB::table('product_details')->insert([
+            [
+                'id'              => 1,
+                'product_id'      => 1,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type and scrambled it to make a type specimen book.</strong></li><li><strong>It has survived not only five centuries...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:51:29',
+                'updated_at'      => '2024-09-12 05:51:29',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 2,
+                'product_id'      => 2,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:53:53',
+                'updated_at'      => '2024-09-12 05:53:53',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 3,
+                'product_id'      => 3,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 4,
+                'product_id'      => 4,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 5,
+                'product_id'      => 5,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 6,
+                'product_id'      => 6,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 7,
+                'product_id'      => 7,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 8,
+                'product_id'      => 8,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 9,
+                'product_id'      => 9,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+            [
+                'id'              => 10,
+                'product_id'      => 10,
+                'price'           => 300.00,
+                'feature_details' => '<ul><li>Innovative Water Filter System</li><li>Powerless System</li><li>Multi-stage Filtering</li><li>Post-mineral Filter For Optimal Taste</li><li>Special Housing To Protect Against Damage And Contamination</li><li>Hygiene, Safety And Easy Maintenance Thanks To High-quality FT Filters</li><li>7 Liter Tank</li><li>Dimensions H x W x D: 42 x 42 x 9.5 cm</li></ul>',
+                'product_details' => '<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p><ul><li><strong>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</strong></li><li><strong>When an unknown printer took a galley of type...</strong></li></ul>',
+                'status'          => 'active',
+                'quantity'        => 10,
+                'created_at'      => '2024-09-12 05:55:55',
+                'updated_at'      => '2024-09-12 05:55:55',
+                'deleted_at'      => null,
+            ],
+        ]);
+    }
+}
